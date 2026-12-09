@@ -1,25 +1,31 @@
-# HaveYourCake — V4 website preview
+# HaveYourCake V5 — two design concepts
 
-A responsive, static multi-page website concept for HaveYourCake.
+## Concept A (refined original)
+The root folder is the refined ivory / burgundy / champagne-gold website. It retains the approved hero direction and includes Home, About, Events and a rebuilt Enquiry page. Pip and decorative flower icons have been removed.
 
-## Pages
-- `index.html` — Home page with approved hero direction, featured creations, brand story, process, testimonials preview and enquiry CTA.
-- `about.html` — Brand story and creative values.
-- `gallery.html` — Dedicated event journal with event stories and category filters.
-- `enquiry.html` — Detailed custom cake structure enquiry form covering occasion, event date, size/tiers, dimensions, shape, colours, flowers/floral decorations, inspiration and budget.
+## Enquiry page
+Customers can now choose between:
+- **Personalise a signature design:** select a pre-designed concept, then choose size, tiers, shape, colour direction and decorative details.
+- **Create a custom structure:** send a separate bespoke brief with occasion, date, venue, size, tiers, shape, palette, floral/decorative direction and inspiration.
 
-## Preview locally
-Open `index.html` in a browser. For a local server, use VS Code Live Server or run `python -m http.server 8000` in this folder and visit `http://localhost:8000`.
+The three preset cards currently use sample stock imagery and concept names. Replace them with the client's actual pre-designed structures before launch.
 
-## Publish with GitHub Pages
-Upload all files in this folder to the root of the existing GitHub repository, replacing older files. Ensure `index.html` is at the repository root. GitHub Pages can publish the static site from `main` / root.
+## WhatsApp setup
+Open `script.js` and replace `947XXXXXXXX` in `WHATSAPP_NUMBER` with the business WhatsApp number using digits only (country code included, no plus sign or spaces). Until this is configured, the form remains in preview mode and will not open a live WhatsApp chat. The forms do not store submissions.
 
-## Before client launch
-- Replace all Unsplash sample photographs with the client's actual cake and event photographs.
-- Replace the sample event descriptions and clearly marked preview testimonials with approved real content.
-- Replace the placeholder WhatsApp number `94770000000` in `script.js` and any WhatsApp links with the business's official number (country code, digits only).
-- Confirm the business contact details, logo, social links, pricing/budget options and form fields with the client.
-- The enquiry form creates a pre-filled WhatsApp message; it does not save submissions to a database. A production form with storage/email notifications requires a backend or form service.
+## Concept B — maximalist experiment
+Open `concept-b/index.html` locally, or after publishing use `/concept-b/`. This is a separate visual direction with its own CSS and JS. It does not overwrite Concept A. It uses bold editorial typography, warm coral, butter yellow and plum, oversized layouts and dramatic cake imagery.
 
-## Design notes
-Ivory, burgundy and champagne gold remain the core palette. Red/gold are accent details. The cake mascot is a small custom inline SVG sticker; it can be removed or replaced with the client's own character/brand illustration.
+## GitHub Pages
+Upload the full contents of this folder to the existing repository, preserving the `concept-b` folder. Keep `index.html` at the repository root. Pages will publish both concepts.
+
+- Concept A: `https://USERNAME.github.io/REPOSITORY/`
+- Concept B: `https://USERNAME.github.io/REPOSITORY/concept-b/`
+
+## Before client approval / launch
+- Replace all stock images with approved client photography.
+- Replace the sample preset names and images with the client's real pre-designed structures.
+- Replace preview testimonials with genuine, approved testimonials or remove them.
+- Configure the WhatsApp number.
+- Confirm the final size options, available colours, decoration choices, and budget bands with the client.
+- Test the site on mobile and desktop.
